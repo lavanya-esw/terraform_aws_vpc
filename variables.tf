@@ -18,8 +18,23 @@ variable "vpc_tags" {
 }
 
 variable "gw_tags"{
-    type = list
+    type = map
     default = {}
+}
+
+variable "public_subnet_cidr"{
+    type = list
+}
+variable "private_subnet_cidr"{
+    type = list
+}
+variable "database_subnet_cidr"{
+    type = list
+}
+
+variable "subnet_tags" {
+    type = map 
+    default = {} 
 }
 
 
