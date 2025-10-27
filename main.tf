@@ -31,6 +31,7 @@ resource "aws_subnet" "public"{
     vpc_id = aws_vpc.main.id
     cidr_block = var.public_subnet_cidr[count.index]
     availability_zone = local.availability_zone_name[count.index]
+    map_public_ip_on_launch = true
 
     tags= merge(
         var.subnet_tags,
